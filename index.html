@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beige Chess MultiMenu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="https://t.me/+998946612013" target="_blank" id="telegramLink">
+        Telegram: +998 94 661 20 13
+    </a>
+</header>
+
+<main>
+
+<!-- 1. Language Menu -->
+<div id="languageMenu" class="menu">
+    <h1>Choose Language / Tilni tanlang / Выберите язык</h1>
+    <button onclick="chooseLanguage('en')">English</button>
+    <button onclick="chooseLanguage('uz')">Oʻzbekcha</button>
+    <button onclick="chooseLanguage('ru')">Русский</button>
+</div>
+
+<!-- 2. Game Mode Menu -->
+<div id="modeMenu" class="menu" style="display:none;">
+    <h1 id="modeTitle">Select Game Mode</h1>
+    <button onclick="selectMode('local')" id="btnLocal">2 Players (One Device)</button>
+    <button onclick="selectMode('ai')" id="btnAI">Play With AI</button>
+    <button onclick="selectMode('multi')" id="btnMulti">Multiplayer</button>
+    <p id="roomDisplay" class="room-code"></p>
+</div>
+
+<!-- 3. Chessboard -->
+<div id="boardContainer" style="display:none;">
+    <div id="board"></div>
+</div>
+
+<div id="infoBox">
+    <h3>Information</h3>
+    <p>
+        Beige Chess supports local play, multiplayer with unique room code, and AI mode.
+        Legal moves are enforced and highlighted. Medium AI level.
+        Theme is beige & black. Contact Telegram above for help.
+    </p>
+</div>
+
+</main>
+
+<footer>
+    <button onclick="showInfo()">Information</button>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chess.js@1.0.0-beta.1/dist/chess.min.js"></script>
+<script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
